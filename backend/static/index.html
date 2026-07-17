@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Labor beutaló asszisztens · Lab Referral Assistant</title>
+  <link rel="stylesheet" href="/widget.css" />
+</head>
+<body>
+  <!--
+    DEMO HOST PAGE. In production the widget is embedded INLINE into the clinic's
+    existing website (not a popup) by dropping the #lab-referral-assistant div and
+    the widget.js/.css includes into any page. Everything below the header
+    simulates the surrounding site content.
+  -->
+  <header class="site-header">
+    <div class="brand">🔬 Klinika · Demo site</div>
+    <nav>Kezdőlap · Szolgáltatások · Kapcsolat</nav>
+  </header>
+
+  <main class="site-main">
+    <section class="site-copy">
+      <h1>Küldje be laborbeutalóját</h1>
+      <p>Töltse fel a beutaló fényképét vagy PDF-jét, és az asszisztens
+         összeállítja a kért vizsgálatokat az aktuális árlistával.</p>
+    </section>
+
+    <!-- ▼ The embeddable assistant. This whole block is the widget. ▼ -->
+    <div id="lab-referral-assistant"></div>
+    <!-- ▲ -------------------------------------------------------- ▲ -->
+  </main>
+
+  <footer class="site-footer">
+    <span id="provider-badge">provider: …</span>
+    <span>· GDPR-conscious · temp files not persisted</span>
+  </footer>
+
+  <script src="/widget.js" defer></script>
+</body>
+</html>

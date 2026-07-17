@@ -1,0 +1,18 @@
+# Docker Compose — self-host deployment (Phase 12).
+# Not required for local dev: `python -m uvicorn app.main:app` from ./backend also works.
+services:
+  api:
+    build: ./backend
+    container_name: lab-referral-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8000"
+    volumes:
+      # Mount client-owned service-account keys read-only; never bake into the image.
+      - ./secrets:/run/secrets:ro
+    restart: unless-stopped
+    # Ephemeral temp uploads live inside the container and auto-delete (see config TEMP_UPLOAD_TTL_SECONDS).

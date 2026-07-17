@@ -1,0 +1,19 @@
+{
+  "_comment": "Expected item-level results per test document, keyed by document id. Used by eval/evaluate.py to compute the accuracy report. The client supplies the authoritative expected results for the agreed test set in the pilot.",
+  "documents": {
+    "sample_form": {
+      "archetype": "form",
+      "expected_canonical_ids": [
+        "teljes-verkep", "glukoz", "vas", "b12-vitamin", "koleszterin",
+        "hdl-koleszterin", "ldl-koleszterin", "trigliceridek", "hba1c",
+        "karbamid", "kreatinin", "hugysav", "natrium", "kalium", "klorid",
+        "got-asat", "gpt-alat", "ggt", "alfa-amilaz", "lipaz",
+        "tsh", "ft4", "ft3", "d-vitamin", "c-peptid", "igf-1"
+      ]
+    },
+    "sample_note": {
+      "archetype": "freetext",
+      "expected_canonical_ids": ["coeliakia-hla"]
+    }
+  }
+}

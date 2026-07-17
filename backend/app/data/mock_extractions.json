@@ -1,0 +1,50 @@
+{
+  "_comment": "Scripted extractor output used ONLY by the mock provider (AI_PROVIDER=mock) so the pipeline + UI run end-to-end with no API keys. Keyed by document archetype. When AI_PROVIDER=anthropic, these are ignored and Claude vision produces the real extraction.",
+
+  "form": {
+    "doc_type": "structured_form",
+    "language": "hu",
+    "overall_image_quality": 0.94,
+    "diagnosis_text": "Kontroll, anyagcsere kivizsgálás",
+    "notes": "SYNLAB checkbox referral; extracting only X-marked rows.",
+    "raw_items": [
+      {"text": "Teljes vérkép", "checked": true, "code": "507", "tube": "L", "confidence": 0.98},
+      {"text": "Glukóz", "checked": true, "code": "45", "tube": "N", "confidence": 0.97},
+      {"text": "Vas (14)", "checked": true, "code": "71", "tube": "N", "confidence": 0.95},
+      {"text": "B12 vitamin (62)", "checked": true, "code": "1252", "tube": "N", "confidence": 0.93},
+      {"text": "Koleszterin (14)", "checked": true, "code": "45", "tube": "N", "confidence": 0.96},
+      {"text": "HDL-koleszterin (14)", "checked": true, "code": "200", "tube": "N", "confidence": 0.95},
+      {"text": "LDL-koleszterin (14)", "checked": true, "code": "250", "tube": "N", "confidence": 0.95},
+      {"text": "Trigliceridek (14)", "checked": true, "code": "54", "tube": "N", "confidence": 0.94},
+      {"text": "Hemoglobin A1c (92)", "checked": true, "code": "1200", "tube": "L", "confidence": 0.92},
+      {"text": "Karbamid", "checked": true, "code": "54", "tube": "N", "confidence": 0.95},
+      {"text": "Kreatinin", "checked": true, "code": "125", "tube": "N", "confidence": 0.96},
+      {"text": "Húgysav", "checked": true, "code": "54", "tube": "N", "confidence": 0.94},
+      {"text": "Nátrium", "checked": true, "code": "63", "tube": "N", "confidence": 0.95},
+      {"text": "Kálium", "checked": true, "code": "63", "tube": "N", "confidence": 0.95},
+      {"text": "Klorid", "checked": true, "code": "63", "tube": "N", "confidence": 0.95},
+      {"text": "GOT (ASAT)", "checked": true, "code": "45", "tube": "N", "confidence": 0.93},
+      {"text": "GPT (ALAT)", "checked": true, "code": "45", "tube": "N", "confidence": 0.93},
+      {"text": "GGT", "checked": true, "code": "54", "tube": "N", "confidence": 0.92},
+      {"text": "α-Amiláz", "checked": true, "code": "179", "tube": "N", "confidence": 0.90},
+      {"text": "Lipáz", "checked": true, "code": "223", "tube": "N", "confidence": 0.90},
+      {"text": "TSH (31)", "checked": true, "code": "600", "tube": "N", "confidence": 0.94},
+      {"text": "fT4 (31)", "checked": true, "code": "900", "tube": "N", "confidence": 0.93},
+      {"text": "fT3 (31)", "checked": true, "code": "900", "tube": "N", "confidence": 0.93},
+      {"text": "D-vitamin (25-OH) (92)", "checked": true, "code": "1610", "tube": "N", "confidence": 0.88},
+      {"text": "C-peptid", "checked": true, "code": "1073", "tube": "N", "confidence": 0.78},
+      {"text": "IGF-1", "checked": true, "code": "894", "tube": "N", "confidence": 0.74}
+    ]
+  },
+
+  "freetext": {
+    "doc_type": "free_text",
+    "language": "hu",
+    "overall_image_quality": 0.70,
+    "diagnosis_text": null,
+    "notes": "Handwritten request: 'Kérem nevezett gyermek Cöliákia HLA vizsgálatát!' — a named child's coeliac HLA test.",
+    "raw_items": [
+      {"text": "Cöliákia HLA vizsgálat", "checked": true, "code": null, "tube": null, "confidence": 0.68}
+    ]
+  }
+}

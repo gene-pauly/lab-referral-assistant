@@ -1,0 +1,31 @@
+canonical_id,official_name,code,price_huf,tube,fasting,turnaround_days,prep_notes,alt_names
+teljes-verkep,Teljes vérkép (5 diff),507,2200,L,no,1,,vérkép;CBC;teljes vérkép;blood count;5 diff;kvantitatív vérkép
+glukoz,Glukóz,45,900,N,yes,1,8-12 óra éhgyomor,glucose;vércukor;GLU;vérglükóz
+vas,Vas,71,1400,N,no,1,,iron;Fe;szérum vas;serum iron
+transzferrin,Transzferrin,300,1900,N,no,2,,transferrin
+ferritin,Ferritin,1000,2600,N,no,2,,
+b12-vitamin,B12 vitamin,1252,3200,N,no,2,,cobalamin;B12;vitamin B12;kobalamin
+folsav,Fólsav,1252,3100,N,no,2,,folate;folic acid;folsav
+koleszterin,Koleszterin,45,1000,N,yes,1,12 óra éhgyomor,cholesterol;összkoleszterin;CHOL;koleszterin
+hdl-koleszterin,HDL-koleszterin,200,1200,N,yes,1,,HDL;HDL koleszterin
+ldl-koleszterin,LDL-koleszterin,250,1200,N,yes,1,,LDL;LDL koleszterin
+trigliceridek,Trigliceridek,54,1000,N,yes,1,12 óra éhgyomor,triglycerides;TG;trigliceridek;triglicerid
+karbamid,Karbamid,54,900,N,no,1,,urea;BUN;carbamide;karbamid
+kreatinin,Kreatinin,125,900,N,no,1,,creatinine;CREA;kreatinin
+hugysav,Húgysav,54,900,N,no,1,,uric acid;urate;húgysav;HGYS
+natrium,Nátrium,63,800,N,no,1,,sodium;Na;nátrium
+kalium,Kálium,63,800,N,no,1,,potassium;K;kálium
+klorid,Klorid,63,800,N,no,1,,chloride;Cl;klorid
+got-asat,GOT (ASAT),45,900,N,no,1,,AST;ASAT;GOT;aszpartát-aminotranszferáz;szgot
+gpt-alat,GPT (ALAT),45,900,N,no,1,,ALT;ALAT;GPT;alanin-aminotranszferáz;szgpt
+ggt,GGT,54,1000,N,no,1,,gamma-GT;GGT;gamma glutamil transzferáz
+alfa-amilaz,α-Amiláz,179,1300,N,no,1,,amylase;amiláz;AMY;alfa-amiláz;a-amiláz
+lipaz,Lipáz,223,1400,N,no,1,,lipase;lipáz
+d-vitamin,D-vitamin (25-OH),1610,4900,N,no,3,,vitamin D;25-OH-D;D3;25-OH D-vitamin;kalcidiol
+c-peptid,C-peptid,1073,3300,N,yes,2,,c-peptide;c peptid
+igf-1,IGF-1,894,4200,N,no,3,,insulin-like growth factor;IGF1;szomatomedin-C
+hba1c,Hemoglobin A1c,1200,2600,L,no,1,,HbA1c;glikált hemoglobin;A1c;hemoglobin a1c
+tsh,TSH,600,1800,N,no,1,,thyroid stimulating hormone;tireotropin
+ft4,fT4,900,1900,N,no,1,,free T4;szabad T4;FT4;szabad tiroxin
+ft3,fT3,900,1900,N,no,1,,free T3;FT3;szabad trijódtironin
+coeliakia-hla,Cöliákia HLA (HLA-DQ2/DQ8),9001,18500,K,no,10,EDTA + citrát cső szükséges,HLA;cöliákia HLA;coeliac HLA;HLA-DQ2;HLA-DQ8;gluténérzékenység HLA;coeliakia hla;hla vizsgálat

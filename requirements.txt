@@ -1,0 +1,13 @@
+# Core (required)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+python-multipart>=0.0.9
+
+# Optional — the app degrades gracefully if these are missing:
+#   anthropic  → real Claude vision extraction (AI_PROVIDER=anthropic)
+#   Pillow     → image preprocessing + form/free-text auto-routing by size
+#   pypdf      → PDF page handling
+anthropic>=0.40
+Pillow>=10.0
+pypdf>=4.0

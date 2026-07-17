@@ -1,0 +1,22 @@
+{
+  "_comment": "Clinic-specific interpretation rules. The client supplies the real set in the pilot. Demonstrates: package expansion, category expansion, one-row-many-tests, and the mandatory diagnosis-exclusion rule.",
+
+  "ignore_diagnosis_field": true,
+
+  "packages": {
+    "lipidprofil": ["koleszterin", "hdl-koleszterin", "ldl-koleszterin", "trigliceridek"],
+    "vesefunkcio": ["karbamid", "kreatinin", "hugysav"],
+    "pajzsmirigy panel": ["tsh", "ft4", "ft3"]
+  },
+
+  "category_expansions": {
+    "ionok": ["natrium", "kalium", "klorid"],
+    "elektrolitok": ["natrium", "kalium", "klorid"],
+    "májenzimek": ["got-asat", "gpt-alat", "ggt"]
+  },
+
+  "one_row_multiple": {
+    "_comment": "A single checked row that legitimately means several distinct tests.",
+    "got (asat) / gpt (alat)": ["got-asat", "gpt-alat"]
+  }
+}

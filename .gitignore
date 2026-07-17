@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Env / secrets
+.env
+.env.local
+*.key
+*.pem
+service-account*.json
+credentials*.json
+
+# Runtime
+backend/tmp_uploads/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Playwright / test artifacts
+.playwright-mcp/
+*.eval_report.json
+
+# Node (frontend build, if added later)
+node_modules/
+dist/
+
+# Client data — never commit real patient documents
+samples/*.png
+samples/*.jpg
+samples/*.jpeg
+samples/*.pdf
+!samples/.gitkeep

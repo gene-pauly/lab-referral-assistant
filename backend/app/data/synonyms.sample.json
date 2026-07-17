@@ -1,0 +1,26 @@
+{
+  "_comment": "Hungarian abbreviations / synonyms → canonical_id. Supplements the alt_names column in the price list. Keys are matched case-insensitively after accent-tolerant normalization. Client will replace this with their real dictionary in the pilot.",
+  "map": {
+    "vvt": "teljes-verkep",
+    "we": "teljes-verkep",
+    "quantitativ verkep": "teljes-verkep",
+    "vcukor": "glukoz",
+    "éhomi vércukor": "glukoz",
+    "na+": "natrium",
+    "k+": "kalium",
+    "cl-": "klorid",
+    "se-vas": "vas",
+    "koleszt": "koleszterin",
+    "trig": "trigliceridek",
+    "d3 vitamin": "d-vitamin",
+    "25 oh d": "d-vitamin",
+    "hgba1c": "hba1c",
+    "glikalt hgb": "hba1c",
+    "tireotrop hormon": "tsh",
+    "szabad t4": "ft4",
+    "szabad t3": "ft3",
+    "hla dq": "coeliakia-hla",
+    "coeliakia genetika": "coeliakia-hla",
+    "glutenerzekenyseg hla": "coeliakia-hla"
+  }
+}
